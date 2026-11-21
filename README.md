@@ -7,13 +7,13 @@
 Segurança ofensiva · Pentest · Desenvolvimento · Infraestrutura · Inteligência Artificial
 
 <p>
-  <img src="https://img.shields.io/badge/credenciais-48-2563EB?style=for-the-badge" alt="48 credenciais distintas">
-  <img src="https://img.shields.io/badge/áreas-11-7C3AED?style=for-the-badge" alt="11 áreas">
-  <img src="https://img.shields.io/badge/carga_documentada-519h_56min-059669?style=for-the-badge" alt="519 horas e 56 minutos de carga documentada">
+  <img src="https://img.shields.io/badge/credenciais-49-2563EB?style=for-the-badge" alt="49 credenciais distintas">
+  <img src="https://img.shields.io/badge/categorias-12-7C3AED?style=for-the-badge" alt="12 categorias">
+  <img src="https://img.shields.io/badge/carga_documentada-527h_56min-059669?style=for-the-badge" alt="527 horas e 56 minutos de carga documentada">
   <img src="https://img.shields.io/badge/período-2025--2026-334155?style=for-the-badge" alt="Período de 2025 a 2026">
 </p>
 
-Repositório pessoal que reúne certificados de conclusão e certificações profissionais, com foco principal em cibersegurança, segurança ofensiva e desenvolvimento.
+Repositório pessoal que reúne certificados de conclusão, certificações profissionais e certificados de participação em eventos, com foco principal em cibersegurança, segurança ofensiva e desenvolvimento.
 
 [Certificações com exame](#certificações-com-exame) · [Visão geral](#visão-geral) · [Catálogo completo](#catálogo-completo) · [Projetos](#projetos) · [Documentos profissionais](#documentos-profissionais)
 
@@ -31,13 +31,13 @@ Repositório pessoal que reúne certificados de conclusão e certificações pro
 | Certificação Fundamentos em Cibersegurança | IBSEC | Exame de conhecimentos e habilidades | 15/03/2026 | [Ver certificado](<Fundamentos/Fundamentos em Cibersegurança.pdf>) |
 | Boas Práticas de Cibersegurança - Cybersecurity Awareness | IBSEC | Exame de conhecimentos e habilidades | 13/03/2026 | [Ver certificado](<Fundamentos/Boas Praticas de  cibersegurança.pdf>) |
 
-O inventário reúne **5 certificações com exame e 43 certificados de conclusão de curso**. Os cursos estão organizados por área no catálogo abaixo; a contagem de credenciais não representa 48 certificações profissionais. O curso **Ethical Hacker, da Cisco Networking Academy**, integra a formação complementar.
+O inventário reúne **5 certificações com exame, 43 certificados de conclusão de curso e 1 certificado de participação em evento**. As formações e participações estão organizadas por categoria no catálogo abaixo; a contagem de credenciais não representa 49 certificações profissionais. O curso **Ethical Hacker, da Cisco Networking Academy**, integra a formação complementar.
 
 As certificações práticas são descritas pelos emissores: [SYCP - Solyd](https://solyd.com.br/), [CRTA - CyberWarFare Labs](https://cyberwarfare.live/product/red-team-analyst-crta/) e [API-RTA - CyberWarFare Labs](https://cyberwarfare.live/product/api-red-team-analyst-api-rta/).
 
 ## Visão geral
 
-| Área | Credenciais | Principais temas |
+| Categoria | Credenciais | Principais temas |
 |---|---:|---|
 | [Fundamentos](<Fundamentos>) | 14 | Segurança da informação, criptografia, redes, privacidade, PowerShell, Assembly e análise de malware |
 | [Pentest](<Pentest>) | 9 | SYCP, CRTA, metodologias, reconhecimento, infraestrutura, Docker, pós-exploração e evasão de antivírus e EDR |
@@ -50,7 +50,8 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | [Bug Bounty](<Bug Bounty>) | 1 | Automação e estratégias de Bug Bounty |
 | [Engenharia Social](<Engenharia social>) | 1 | Phishing e engenharia social |
 | [Mobile](<Mobile>) | 2 | Pentest em aplicativos Android e desenvolvimento de malware em laboratório |
-| **Total** | **48** | |
+| [Eventos](<Eventos>) | 1 | Compartilhamento de conhecimentos em segurança cibernética |
+| **Total** | **49** | |
 
 ### Emissores
 
@@ -63,12 +64,13 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | Desec Security | 1 |
 | CyberWarFare Labs | 2 |
 | Hacking Club | 1 |
+| #_4root | 1 |
 
-> A carga horária total de **519 h 56 min** considera as 40 credenciais que informam duração no próprio certificado. Certificações ou cursos sem carga horária declarada não entram nessa soma. Cada credencial é contada uma única vez, sem duplicatas. A carga é a duração declarada pelos emissores, não uma medição de horas individuais de estudo.
+> A carga horária total de **527 h 56 min** considera as 41 credenciais que informam duração no próprio certificado. A soma inclui 8 h de participação no WebTalks 2026. Documentos sem carga horária declarada não entram nessa soma. Cada credencial é contada uma única vez, sem duplicatas. A carga é a duração declarada pelos emissores para cursos e eventos, não uma medição de horas individuais de estudo.
 
 ## Catálogo completo
 
-Cada formação abaixo possui acesso direto ao certificado armazenado no repositório. Quando o emissor oferece uma página pública de autenticidade, o link de validação também está disponível.
+Cada formação ou participação abaixo possui acesso direto ao certificado armazenado no repositório. Quando o emissor oferece uma página pública de autenticidade, o link de validação também está disponível.
 
 <details>
 <summary><strong>Pentest - 9 credenciais</strong></summary>
@@ -206,6 +208,17 @@ Cada formação abaixo possui acesso direto ao certificado armazenado no reposit
 
 </details>
 
+<details>
+<summary><strong>Eventos - 1 participação certificada</strong></summary>
+
+| Evento | Emissor | Carga horária | Realização | Evidência |
+|---|---|---:|---:|---|
+| #_4root WebTalks 2026 | #_4root | 8 h | 17 e 18/11/2026 | [PDF](<Eventos/Certificado_WebTalks_Samuel Ziger.pdf>) |
+
+Certificado de participação em evento online de compartilhamento de conhecimentos em segurança cibernética.
+
+</details>
+
 ## Projetos
 
 - [RedTeam-Essentials](https://github.com/Samuel-Ziger/RedTeam-Essentials): repositório educacional de autoria própria com materiais de estudo de segurança ofensiva, Red Team e pentest. Complementa este catálogo de formação com conteúdo técnico.
@@ -219,7 +232,7 @@ Os documentos da pasta <code>Outros/</code> não entram na contagem de credencia
 - [Currículo em inglês - PDF](<Outros/Samuel_Ziger.pdf>)
 - [Currículo em inglês - DOCX](<Outros/Samuel_Ziger_CV_EN.docx>)
 
-As versões em português e inglês apresentam as mesmas experiências e certificações, com cursos complementares selecionados por relevância. Atualizadas em **19 de novembro de 2026**.
+As versões em português e inglês apresentam as mesmas experiências e certificações, com cursos e eventos complementares selecionados por relevância. Atualizadas em **21 de novembro de 2026**.
 
 ## Observações
 
@@ -232,7 +245,7 @@ As versões em português e inglês apresentam as mesmas experiências e certifi
 
 <div align="center">
 
-**Última revisão do inventário: 19 de novembro de 2026**
+**Última revisão do inventário: 21 de novembro de 2026**
 
 [Voltar ao topo](#certificações-e-formação)
 
