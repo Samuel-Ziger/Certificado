@@ -7,9 +7,9 @@
 Segurança ofensiva · Pentest · Desenvolvimento · Infraestrutura · Inteligência Artificial
 
 <p>
-  <img src="https://img.shields.io/badge/credenciais-49-2563EB?style=for-the-badge" alt="49 credenciais distintas">
+  <img src="https://img.shields.io/badge/credenciais-50-2563EB?style=for-the-badge" alt="50 credenciais distintas">
   <img src="https://img.shields.io/badge/categorias-12-7C3AED?style=for-the-badge" alt="12 categorias">
-  <img src="https://img.shields.io/badge/carga_documentada-527h_56min-059669?style=for-the-badge" alt="527 horas e 56 minutos de carga documentada">
+  <img src="https://img.shields.io/badge/carga_documentada-532h_56min-059669?style=for-the-badge" alt="532 horas e 56 minutos de carga documentada">
   <img src="https://img.shields.io/badge/período-2025--2026-334155?style=for-the-badge" alt="Período de 2025 a 2026">
 </p>
 
@@ -31,7 +31,7 @@ Repositório pessoal que reúne certificados de conclusão, certificações prof
 | Certificação Fundamentos em Cibersegurança | IBSEC | Exame de conhecimentos e habilidades | 15/03/2026 | [Ver certificado](<Fundamentos/Fundamentos em Cibersegurança.pdf>) |
 | Boas Práticas de Cibersegurança - Cybersecurity Awareness | IBSEC | Exame de conhecimentos e habilidades | 13/03/2026 | [Ver certificado](<Fundamentos/Boas Praticas de  cibersegurança.pdf>) |
 
-O inventário reúne **5 certificações com exame, 43 certificados de conclusão de curso e 1 certificado de participação em evento**. As formações e participações estão organizadas por categoria no catálogo abaixo; a contagem de credenciais não representa 49 certificações profissionais. O curso **Ethical Hacker, da Cisco Networking Academy**, integra a formação complementar.
+O inventário reúne **5 certificações com exame, 44 certificados de conclusão de curso e 1 certificado de participação em evento**. As formações e participações estão organizadas por categoria no catálogo abaixo; a contagem de credenciais não representa 50 certificações profissionais. O curso **Ethical Hacker, da Cisco Networking Academy**, integra a formação complementar.
 
 As certificações práticas são descritas pelos emissores: [SYCP - Solyd](https://solyd.com.br/), [CRTA - CyberWarFare Labs](https://cyberwarfare.live/product/red-team-analyst-crta/) e [API-RTA - CyberWarFare Labs](https://cyberwarfare.live/product/api-red-team-analyst-api-rta/).
 
@@ -41,7 +41,7 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 |---|---:|---|
 | [Fundamentos](<Fundamentos>) | 14 | Segurança da informação, criptografia, redes, privacidade, PowerShell, Assembly e análise de malware |
 | [Pentest](<Pentest>) | 9 | SYCP, CRTA, metodologias, reconhecimento, infraestrutura, Docker, pós-exploração e evasão de antivírus e EDR |
-| [Inteligência Artificial](<IA>) | 4 | Machine Learning, LLMs, IA generativa e engenharia de prompts |
+| [Inteligência Artificial](<IA>) | 5 | Machine Learning, IA generativa, segurança de LLMs e engenharia de prompts |
 | [Programação](<Programação>) | 3 | Python, orientação a objetos, automação, algoritmos e C |
 | [Redes e infraestrutura](<Redes e infra>) | 4 | MITM, Wi-Fi, DoS e botnets |
 | [Sistemas](<Sistemas>) | 3 | Linux, Shell Script, Windows e Active Directory |
@@ -51,13 +51,13 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | [Engenharia Social](<Engenharia social>) | 1 | Phishing e engenharia social |
 | [Mobile](<Mobile>) | 2 | Pentest em aplicativos Android e desenvolvimento de malware em laboratório |
 | [Eventos](<Eventos>) | 1 | Compartilhamento de conhecimentos em segurança cibernética |
-| **Total** | **49** | |
+| **Total** | **50** | |
 
 ### Emissores
 
 | Instituição | Credenciais |
 |---|---:|
-| Solyd Offensive Security | 32 |
+| Solyd Offensive Security | 33 |
 | DIO | 7 |
 | Cisco Networking Academy | 3 |
 | IBSEC - Instituto Brasileiro de Cibersegurança | 2 |
@@ -66,7 +66,7 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | Hacking Club | 1 |
 | #_4root | 1 |
 
-> A carga horária total de **527 h 56 min** considera as 41 credenciais que informam duração no próprio certificado. A soma inclui 8 h de participação no WebTalks 2026. Documentos sem carga horária declarada não entram nessa soma. Cada credencial é contada uma única vez, sem duplicatas. A carga é a duração declarada pelos emissores para cursos e eventos, não uma medição de horas individuais de estudo.
+> A carga horária total de **532 h 56 min** considera as 42 credenciais que informam duração no próprio certificado. A soma inclui 8 h de participação no WebTalks 2026. Documentos sem carga horária declarada não entram nessa soma. Cada credencial é contada uma única vez, sem duplicatas. A carga é a duração declarada pelos emissores para cursos e eventos, não uma medição de horas individuais de estudo.
 
 ## Catálogo completo
 
@@ -158,10 +158,11 @@ Cada formação ou participação abaixo possui acesso direto ao certificado arm
 </details>
 
 <details>
-<summary><strong>Inteligência Artificial - 4 credenciais</strong></summary>
+<summary><strong>Inteligência Artificial - 5 credenciais</strong></summary>
 
 | Formação | Emissor | Carga horária | Conclusão | Evidência |
 |---|---|---:|---:|---|
+| LLM Hacking - Exploração de Inteligências Artificiais | Solyd | 5 h | 01/12/2026 | [PDF](<IA/LLM HACKING - Exploração de Inteligência Artificiais.pdf>) · [Validar](https://solyd.com.br/verificar/7l5c7hKi7q) |
 | A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes | DIO | 1 h | 03/03/2026 | [PDF](<IA/A Era da IA Machine Learning, LLMs, IA Generativa e Agentes.pdf>) |
 | Fundamentos de Modelos de Linguagem de Grande Escala | DIO | 1 h | 05/03/2026 | [PDF](<IA/Fundamentos de Modelos de Linguagem de Grande Escala.pdf>) |
 | Introdução à Engenharia de Prompts | DIO | 1 h | 05/03/2026 | [PDF](<IA/Introdução à Engenharia de prompts.pdf>) |
@@ -232,7 +233,7 @@ Os documentos da pasta <code>Outros/</code> não entram na contagem de credencia
 - [Currículo em inglês - PDF](<Outros/Samuel_Ziger.pdf>)
 - [Currículo em inglês - DOCX](<Outros/Samuel_Ziger_CV_EN.docx>)
 
-As versões em português e inglês apresentam as mesmas experiências e certificações, com cursos e eventos complementares selecionados por relevância. Atualizadas em **21 de novembro de 2026**.
+As versões em português e inglês apresentam as mesmas experiências e certificações, com cursos e eventos complementares selecionados por relevância. Atualizadas em **1 de dezembro de 2026**.
 
 ## Observações
 
@@ -245,7 +246,7 @@ As versões em português e inglês apresentam as mesmas experiências e certifi
 
 <div align="center">
 
-**Última revisão do inventário: 21 de novembro de 2026**
+**Última revisão do inventário: 1 de dezembro de 2026**
 
 [Voltar ao topo](#certificações-e-formação)
 
