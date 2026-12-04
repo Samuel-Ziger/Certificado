@@ -7,9 +7,9 @@
 Segurança ofensiva · Pentest · Desenvolvimento · Infraestrutura · Inteligência Artificial
 
 <p>
-  <img src="https://img.shields.io/badge/credenciais-50-2563EB?style=for-the-badge" alt="50 credenciais distintas">
+  <img src="https://img.shields.io/badge/credenciais-51-2563EB?style=for-the-badge" alt="51 credenciais distintas">
   <img src="https://img.shields.io/badge/categorias-12-7C3AED?style=for-the-badge" alt="12 categorias">
-  <img src="https://img.shields.io/badge/carga_documentada-532h_56min-059669?style=for-the-badge" alt="532 horas e 56 minutos de carga documentada">
+  <img src="https://img.shields.io/badge/carga_documentada-550h_16min-059669?style=for-the-badge" alt="550 horas e 16 minutos de carga documentada">
   <img src="https://img.shields.io/badge/período-2025--2026-334155?style=for-the-badge" alt="Período de 2025 a 2026">
 </p>
 
@@ -31,7 +31,7 @@ Repositório pessoal que reúne certificados de conclusão, certificações prof
 | Certificação Fundamentos em Cibersegurança | IBSEC | Exame de conhecimentos e habilidades | 15/03/2026 | [Ver certificado](<Fundamentos/Fundamentos em Cibersegurança.pdf>) |
 | Boas Práticas de Cibersegurança - Cybersecurity Awareness | IBSEC | Exame de conhecimentos e habilidades | 13/03/2026 | [Ver certificado](<Fundamentos/Boas Praticas de  cibersegurança.pdf>) |
 
-O inventário reúne **5 certificações com exame, 44 certificados de conclusão de curso e 1 certificado de participação em evento**. As formações e participações estão organizadas por categoria no catálogo abaixo; a contagem de credenciais não representa 50 certificações profissionais. O curso **Ethical Hacker, da Cisco Networking Academy**, integra a formação complementar.
+O inventário reúne **5 certificações com exame, 45 certificados de conclusão de curso e 1 certificado de participação em evento**. As formações e participações estão organizadas por categoria no catálogo abaixo; a contagem de credenciais não representa 51 certificações profissionais. O curso **Ethical Hacker, da Cisco Networking Academy**, integra a formação complementar.
 
 As certificações práticas são descritas pelos emissores: [SYCP - Solyd](https://solyd.com.br/), [CRTA - CyberWarFare Labs](https://cyberwarfare.live/product/red-team-analyst-crta/) e [API-RTA - CyberWarFare Labs](https://cyberwarfare.live/product/api-red-team-analyst-api-rta/).
 
@@ -39,7 +39,7 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 
 | Categoria | Credenciais | Principais temas |
 |---|---:|---|
-| [Fundamentos](<Fundamentos>) | 14 | Segurança da informação, criptografia, redes, privacidade, PowerShell, Assembly e análise de malware |
+| [Fundamentos](<Fundamentos>) | 15 | Segurança da informação, criptografia, redes, privacidade, PowerShell, Assembly, análise de malware e eletrônica |
 | [Pentest](<Pentest>) | 9 | SYCP, CRTA, metodologias, reconhecimento, infraestrutura, Docker, pós-exploração e evasão de antivírus e EDR |
 | [Inteligência Artificial](<IA>) | 5 | Machine Learning, IA generativa, segurança de LLMs e engenharia de prompts |
 | [Programação](<Programação>) | 3 | Python, orientação a objetos, automação, algoritmos e C |
@@ -51,13 +51,13 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | [Engenharia Social](<Engenharia social>) | 1 | Phishing e engenharia social |
 | [Mobile](<Mobile>) | 2 | Pentest em aplicativos Android e desenvolvimento de malware em laboratório |
 | [Eventos](<Eventos>) | 1 | Compartilhamento de conhecimentos em segurança cibernética |
-| **Total** | **50** | |
+| **Total** | **51** | |
 
 ### Emissores
 
 | Instituição | Credenciais |
 |---|---:|
-| Solyd Offensive Security | 33 |
+| Solyd Offensive Security | 34 |
 | DIO | 7 |
 | Cisco Networking Academy | 3 |
 | IBSEC - Instituto Brasileiro de Cibersegurança | 2 |
@@ -66,7 +66,7 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | Hacking Club | 1 |
 | #_4root | 1 |
 
-> A carga horária total de **532 h 56 min** considera as 42 credenciais que informam duração no próprio certificado. A soma inclui 8 h de participação no WebTalks 2026. Documentos sem carga horária declarada não entram nessa soma. Cada credencial é contada uma única vez, sem duplicatas. A carga é a duração declarada pelos emissores para cursos e eventos, não uma medição de horas individuais de estudo.
+> A carga horária total de **550 h 16 min** considera as 43 credenciais que informam duração no próprio certificado. A soma inclui 8 h de participação no WebTalks 2026. Documentos sem carga horária declarada não entram nessa soma. Cada credencial é contada uma única vez, sem duplicatas. A carga é a duração declarada pelos emissores para cursos e eventos, não uma medição de horas individuais de estudo.
 
 ## Catálogo completo
 
@@ -90,12 +90,13 @@ Cada formação ou participação abaixo possui acesso direto ao certificado arm
 </details>
 
 <details>
-<summary><strong>Fundamentos - 14 credenciais</strong></summary>
+<summary><strong>Fundamentos - 15 credenciais</strong></summary>
 
 | Formação | Emissor | Carga horária | Conclusão | Evidência |
 |---|---|---:|---:|---|
 | Certificação Fundamentos em Cibersegurança | IBSEC | - | 15/03/2026 | [PDF](<Fundamentos/Fundamentos em Cibersegurança.pdf>) |
 | Boas Práticas de Cibersegurança - Cybersecurity Awareness | IBSEC | - | 13/03/2026 | [PDF](<Fundamentos/Boas Praticas de  cibersegurança.pdf>) |
+| Fundamentos de Eletrônica | Solyd | 17 h 20 min | 04/12/2026 | [PDF](<Fundamentos/Fundamentos de Eletrônica.pdf>) · [Validar](https://solyd.com.br/verificar/JQEt4ukVjb) |
 | Introdução ao Hacking e Pentest 3.0 | Solyd | 16 h | 17/11/2026 | [PDF](<Fundamentos/Introdução ao Hacking e Pentest 3.0.pdf>) · [Validar](https://solyd.com.br/verificar/RuhBwezrRL) |
 | Fundamentos de Análise e Desenvolvimento de Malwares | Solyd | 26 h 40 min | 11/11/2026 | [PDF](<Fundamentos/Fundamentos de Análise e Desenvolvimento de Malware.pdf>) · [Validar](https://solyd.com.br/verificar/Hbfs04kAPI) |
 | Fundamentos de Assembly para Pentester e Desenvolvimento de Exploits | Solyd | 13 h 20 min | 10/11/2026 | [PDF](<Fundamentos/Fundamentos de Assembly para Pentester.pdf>) · [Validar](https://solyd.com.br/verificar/84DAC5sQFi) |
@@ -233,7 +234,7 @@ Os documentos da pasta <code>Outros/</code> não entram na contagem de credencia
 - [Currículo em inglês - PDF](<Outros/Samuel_Ziger.pdf>)
 - [Currículo em inglês - DOCX](<Outros/Samuel_Ziger_CV_EN.docx>)
 
-As versões em português e inglês apresentam as mesmas experiências e certificações, com cursos e eventos complementares selecionados por relevância. Atualizadas em **1 de dezembro de 2026**.
+As versões em português e inglês apresentam as mesmas experiências e certificações, com cursos e eventos complementares selecionados por relevância. Atualizadas em **4 de dezembro de 2026**.
 
 ## Observações
 
@@ -246,7 +247,7 @@ As versões em português e inglês apresentam as mesmas experiências e certifi
 
 <div align="center">
 
-**Última revisão do inventário: 1 de dezembro de 2026**
+**Última revisão do inventário: 4 de dezembro de 2026**
 
 [Voltar ao topo](#certificações-e-formação)
 
