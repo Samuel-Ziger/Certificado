@@ -15,7 +15,7 @@ Segurança ofensiva · Pentest · Desenvolvimento · Infraestrutura · Inteligê
 
 Repositório pessoal que reúne certificados de conclusão, certificações profissionais e certificados de participação em eventos, com foco principal em cibersegurança, segurança ofensiva e desenvolvimento.
 
-[Certificações com exame](#certificações-com-exame) · [Visão geral](#visão-geral) · [Catálogo completo](#catálogo-completo) · [Projetos](#projetos) · [Documentos profissionais](#documentos-profissionais)
+[Certificações com exame](#certificações-com-exame) · [Visão geral](#visão-geral) · [Catálogo completo](#catálogo-completo) · [Competições e CTF](#competições-e-ctf) · [Projetos](#projetos) · [Documentos profissionais](#documentos-profissionais)
 
 </div>
 
@@ -223,6 +223,17 @@ Cada formação ou participação abaixo possui acesso direto ao certificado arm
 Certificado de participação em evento online de compartilhamento de conhecimentos em segurança cibernética.
 
 </details>
+
+## Competições e CTF
+
+Participação em CTFs (Capture the Flag) de segurança ofensiva, com desafios de exploração, lógica de ataque e OSINT. Essas colocações não entram na contagem de credenciais do inventário.
+
+| Edição | Colocação | Pontuação | Status |
+|---|---:|---:|---|
+| CTF Solyd — 10ª Edição | 4º lugar | 5.300 pontos | Finalizada |
+| CTF Solyd — 9ª Edição | 16º lugar | 4.250 pontos | Finalizada |
+
+Progressão do 16º para o 4º lugar entre as duas edições mais recentes do CTF da Solyd Offensive Security.
 
 ## Projetos
 
