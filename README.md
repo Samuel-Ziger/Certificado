@@ -7,7 +7,7 @@
 Segurança ofensiva · Pentest · Desenvolvimento · Infraestrutura · Inteligência Artificial
 
 <p>
-  <img src="https://img.shields.io/badge/credenciais-52-2563EB?style=for-the-badge" alt="52 credenciais distintas">
+  <img src="https://img.shields.io/badge/credenciais-53-2563EB?style=for-the-badge" alt="53 credenciais distintas">
   <img src="https://img.shields.io/badge/categorias-12-7C3AED?style=for-the-badge" alt="12 categorias">
   <img src="https://img.shields.io/badge/carga_documentada-564h_56min-059669?style=for-the-badge" alt="564 horas e 56 minutos de carga documentada">
   <img src="https://img.shields.io/badge/período-2025--2026-334155?style=for-the-badge" alt="Período de 2025 a 2026">
@@ -25,13 +25,14 @@ Repositório pessoal que reúne certificados de conclusão, certificações prof
 
 | Credencial | Emissor | Avaliação | Conclusão | Evidência |
 |---|---|---|---:|---|
+| Certified Cyber Security Analyst - C3SA | CyberWarFare Labs | Exame prático | 18/12/2026 | [Ver certificado](<Pentest/C3SA.pdf>) |
 | Certified API Red Team Analyst - API-RTA | CyberWarFare Labs | Exame prático | 14/11/2026 | [Ver certificado](<Web/API-RTA.pdf>) |
 | Certified Red Team Analyst - CRTA | CyberWarFare Labs | Exame prático | 30/10/2026 | [Ver certificado](<Pentest/CRTA.pdf>) |
 | Solyd Certified Pentester - SYCP | Solyd Offensive Security | Exame prático | 09/06/2026 | [Ver certificado](<Pentest/Solyd-SYCP.pdf>) |
 | Certificação Fundamentos em Cibersegurança | IBSEC | Exame de conhecimentos e habilidades | 15/03/2026 | [Ver certificado](<Fundamentos/Fundamentos em Cibersegurança.pdf>) |
 | Boas Práticas de Cibersegurança - Cybersecurity Awareness | IBSEC | Exame de conhecimentos e habilidades | 13/03/2026 | [Ver certificado](<Fundamentos/Boas Praticas de  cibersegurança.pdf>) |
 
-O inventário reúne **5 certificações com exame, 46 certificados de conclusão de curso e 1 certificado de participação em evento**. As formações e participações estão organizadas por categoria no catálogo abaixo; a contagem de credenciais não representa 52 certificações profissionais. O curso **Ethical Hacker, da Cisco Networking Academy**, integra a formação complementar.
+O inventário reúne **6 certificações com exame, 46 certificados de conclusão de curso e 1 certificado de participação em evento**. As formações e participações estão organizadas por categoria no catálogo abaixo; a contagem de credenciais não representa 53 certificações profissionais. O curso **Ethical Hacker, da Cisco Networking Academy**, integra a formação complementar.
 
 As certificações práticas são descritas pelos emissores: [SYCP - Solyd](https://solyd.com.br/), [CRTA - CyberWarFare Labs](https://cyberwarfare.live/product/red-team-analyst-crta/) e [API-RTA - CyberWarFare Labs](https://cyberwarfare.live/product/api-red-team-analyst-api-rta/).
 
@@ -40,7 +41,7 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | Categoria | Credenciais | Principais temas |
 |---|---:|---|
 | [Fundamentos](<Fundamentos>) | 15 | Segurança da informação, criptografia, redes, privacidade, PowerShell, Assembly, análise de malware e eletrônica |
-| [Pentest](<Pentest>) | 10 | SYCP, CRTA, metodologias, reconhecimento, infraestrutura, gadgets, Docker, pós-exploração e evasão de antivírus e EDR |
+| [Pentest](<Pentest>) | 11 | C3SA, SYCP, CRTA, metodologias, reconhecimento, infraestrutura, gadgets, Docker, pós-exploração e evasão de antivírus e EDR |
 | [Inteligência Artificial](<IA>) | 5 | Machine Learning, IA generativa, segurança de LLMs e engenharia de prompts |
 | [Programação](<Programação>) | 3 | Python, orientação a objetos, automação, algoritmos e C |
 | [Redes e infraestrutura](<Redes e infra>) | 4 | MITM, Wi-Fi, DoS e botnets |
@@ -51,7 +52,7 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | [Engenharia Social](<Engenharia social>) | 1 | Phishing e engenharia social |
 | [Mobile](<Mobile>) | 2 | Pentest em aplicativos Android e desenvolvimento de malware em laboratório |
 | [Eventos](<Eventos>) | 1 | Compartilhamento de conhecimentos em segurança cibernética |
-| **Total** | **52** | |
+| **Total** | **53** | |
 
 ### Emissores
 
@@ -62,7 +63,7 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 | Cisco Networking Academy | 3 |
 | IBSEC - Instituto Brasileiro de Cibersegurança | 2 |
 | Desec Security | 1 |
-| CyberWarFare Labs | 2 |
+| CyberWarFare Labs | 3 |
 | Hacking Club | 1 |
 | #_4root | 1 |
 
@@ -73,10 +74,11 @@ As certificações práticas são descritas pelos emissores: [SYCP - Solyd](http
 Cada formação ou participação abaixo possui acesso direto ao certificado armazenado no repositório. Quando o emissor oferece uma página pública de autenticidade, o link de validação também está disponível.
 
 <details>
-<summary><strong>Pentest - 10 credenciais</strong></summary>
+<summary><strong>Pentest - 11 credenciais</strong></summary>
 
 | Formação | Emissor | Carga horária | Conclusão | Evidência |
 |---|---|---:|---:|---|
+| Certified Cyber Security Analyst - C3SA | CyberWarFare Labs | - | 18/12/2026 | [PDF](<Pentest/C3SA.pdf>) |
 | Certified Red Team Analyst - CRTA | CyberWarFare Labs | - | 30/10/2026 | [PDF](<Pentest/CRTA.pdf>) |
 | Solyd Certified Pentester - SYCP | Solyd Offensive Security | - | 09/06/2026 | [PDF](<Pentest/Solyd-SYCP.pdf>) |
 | Gadgets para Pentest e Red Team | Solyd | 14 h 40 min | 04/12/2026 | [PDF](<Pentest/Gadgets para Pentest e Red Team.pdf>) · [Validar](https://solyd.com.br/verificar/4ojKVgetzS) |
@@ -248,7 +250,7 @@ As versões em português e inglês apresentam as mesmas experiências e certifi
 
 <div align="center">
 
-**Última revisão do inventário: 4 de dezembro de 2026**
+**Última revisão do inventário: 18 de dezembro de 2026**
 
 [Voltar ao topo](#certificações-e-formação)
 
